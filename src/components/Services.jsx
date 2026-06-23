@@ -6,6 +6,12 @@ import SectionHeading from './SectionHeading'
 import AnimateIn, { StaggerChildren, StaggerItem } from './AnimateIn'
 import TiltCard from './TiltCard'
 
+const categoryImagePosition = {
+  facial: 'object-center',
+  wellness: 'object-center',
+  cosmetic: 'object-center',
+}
+
 export default function Services() {
   const [activeCategory, setActiveCategory] = useState(serviceCategories[0].id)
 
@@ -27,16 +33,26 @@ export default function Services() {
         <AnimateIn delay={0.1}>
           <div className="relative rounded-3xl overflow-hidden mb-12 h-48 md:h-64">
             <AnimatePresence mode="wait">
-              <motion.img
+              <motion.div
                 key={activeCategory}
-                src={categoryImages[activeCategory]}
-                alt={current.name}
                 initial={{ opacity: 0, scale: 1.1 }}
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0 }}
                 transition={{ duration: 0.6 }}
-                className="absolute inset-0 w-full h-full object-cover"
-              />
+                className="absolute inset-0"
+              >
+                <picture>
+                  <source
+                    media="(min-width: 768px)"
+                    srcSet={categoryImages[activeCategory].desktop}
+                  />
+                  <img
+                    src={categoryImages[activeCategory].mobile}
+                    alt={current.name}
+                    className={`absolute inset-0 w-full h-full object-cover ${categoryImagePosition[activeCategory]}`}
+                  />
+                </picture>
+              </motion.div>
             </AnimatePresence>
             <div className="absolute inset-0 bg-gradient-to-r from-rose-900/50 to-transparent" />
             <div className="absolute bottom-6 left-6">

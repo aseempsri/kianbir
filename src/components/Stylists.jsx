@@ -23,11 +23,11 @@ export default function Stylists() {
             <StaggerItem key={stylist.id}>
               <TiltCard className="h-full">
                 <div className="glass-card rounded-2xl overflow-hidden h-full group hover:shadow-lg hover:shadow-rose-100/30 transition-shadow">
-                  <div className="h-56 relative overflow-hidden">
+                  <div className="h-64 sm:h-56 relative overflow-hidden">
                     <motion.img
                       src={stylist.image}
                       alt={stylist.name}
-                      className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                      className={`w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ${stylist.imagePosition ?? ''}`}
                       whileHover={{ scale: 1.05 }}
                     />
                     <div className={`absolute inset-0 bg-gradient-to-t from-rose-900/40 via-transparent to-transparent`} />

@@ -70,7 +70,7 @@ export default function Testimonials() {
             ))}
           </StaggerChildren>
 
-          <AnimateIn direction="right" delay={0.2}>
+          <AnimateIn direction="right" delay={0.2} className="hidden md:block">
             <h3 className="font-display text-2xl font-semibold text-stone-800 mb-6">
               Before & After Gallery
             </h3>

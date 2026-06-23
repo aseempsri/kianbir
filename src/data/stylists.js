@@ -48,5 +48,6 @@ export const stylists = [
     initials: 'RS',
     gradient: 'from-emerald-200 to-peach-300',
     image: images.team.riya,
+    imagePosition: 'object-[center_20%]',
   },
 ]

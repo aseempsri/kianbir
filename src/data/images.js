@@ -8,9 +8,18 @@ export const images = {
     main: assetUrl('/images/hero/main.jpg'),
   },
   categories: {
-    facial: assetUrl('/images/categories/facial.jpg'),
-    wellness: assetUrl('/images/categories/wellness.jpg'),
-    cosmetic: assetUrl('/images/categories/cosmetic.jpg'),
+    facial: {
+      mobile: assetUrl('/images/categories/facial-mobile.jpg'),
+      desktop: assetUrl('/images/categories/facial-desktop.jpg'),
+    },
+    wellness: {
+      mobile: assetUrl('/images/categories/wellness-mobile.jpg'),
+      desktop: assetUrl('/images/categories/wellness-desktop.jpg'),
+    },
+    cosmetic: {
+      mobile: assetUrl('/images/categories/cosmetic-mobile.jpg'),
+      desktop: assetUrl('/images/categories/cosmetic-desktop.jpg'),
+    },
   },
   services: {
     'glass-skin': assetUrl('/images/services/glass-skin.jpg'),
