@@ -6,7 +6,7 @@ import TiltCard from './TiltCard'
 
 export default function Stylists() {
   return (
-    <section id="team" className="py-24 relative">
+    <section id="team" className="py-24 relative overflow-hidden">
       <div className="glow-orb w-80 h-80 bg-rose-100/40 -left-20 bottom-0" />
 
       <div className="max-w-7xl mx-auto px-6 relative z-10">

@@ -11,7 +11,7 @@ export default function App() {
   return (
     <>
       <Navbar />
-      <main>
+      <main className="w-full overflow-x-hidden">
         <Hero />
         <Services />
         <Products />

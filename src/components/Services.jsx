@@ -18,7 +18,7 @@ export default function Services() {
   const current = serviceCategories.find((c) => c.id === activeCategory)
 
   return (
-    <section id="services" className="py-24 relative">
+    <section id="services" className="py-24 relative overflow-hidden">
       <div className="glow-orb w-72 h-72 bg-peach-200/30 -right-20 top-20" />
 
       <div className="max-w-7xl mx-auto px-6 relative z-10">
