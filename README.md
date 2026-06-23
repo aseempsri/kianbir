@@ -35,7 +35,7 @@ npm run preview
 
 Every push to `main` deploys automatically via [GitHub Actions](.github/workflows/deploy.yml).
 
-**Live site:** https://aseempsri.github.io/kianbir/
+**Live site:** https://kianbir.com (custom domain) · https://aseempsri.github.io/kianbir/
 
 ### One-time GitHub setup
 
@@ -48,4 +48,4 @@ Every push to `main` deploys automatically via [GitHub Actions](.github/workflow
 npm run build:pages
 ```
 
-This sets the `/kianbir/` base path so images and assets load correctly on GitHub Pages.
+This sets the root `/` base path so images and assets load on the custom domain.
